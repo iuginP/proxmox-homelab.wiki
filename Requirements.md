@@ -4,7 +4,7 @@ Before you begin, ensure your workstation meets the following requirements:
 - **Terraform**: Infrastructure as Code (IaC) tool for provisioning the infrastructure VMs.
 - **Ansible**: Automation tool for configuration management of the infrastructure.
 
-### Installing Packer
+# Installing Packer
 
 
 
@@ -22,7 +22,7 @@ Than install the plugins to work with Proxmox:
 packer plugins install github.com/hashicorp/proxmox
 ```
 
-### Installing Terraform
+# Installing Terraform
 
 ```bash
 wget -O - https://apt.releases.hashicorp.com/gpg | sudo gpg --dearmor -o /usr/share/keyrings/hashicorp-archive-keyring.gpg
@@ -32,7 +32,7 @@ sudo apt update && sudo apt install terraform
 
 For more details on the installation, follow the instructions on the [official website](https://developer.hashicorp.com/terraform/install).
 
-### Installing Ansible
+# Installing Ansible
 
 To use ansible you can either install it on the system:
 
