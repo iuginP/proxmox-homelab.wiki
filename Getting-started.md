@@ -1,3 +1,5 @@
+Before running the project, please check that you have all the [requirements](https://github.com/iuginP/proxmox-homelab/wiki/Requirements).
+
 To build and deploy your infrastructure:
 
 1. **Build VM Templates with Packer**: Create the base images.
