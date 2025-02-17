@@ -11,7 +11,7 @@ To build and deploy your infrastructure:
 First of all you can create the Ubuntu Server templates compatible with **cloud init**. For example for Ubuntu Server 24.04 LTS you can run the following command:
 
 ```
-packer build -var-file='environments/production.pkr.hcl' 'builds/ubuntu/24-04-lts/.'
+packer build -var-file='environments/test.pkr.hcl' 'builds/ubuntu/24-04-lts/.'
 ```
 
 In case you need to overwrite an existing VM you can add the option `--force` that will replace it.
