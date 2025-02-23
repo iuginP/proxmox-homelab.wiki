@@ -36,5 +36,8 @@ Finally you can run your Ansible playbook to configure the servers.
 ```bash
 cd ansible/
 make activate
-ansible-playbook -i ../environments/test/ansible playbook.yml
+# Check the inventory
+export $(grep -v " " "../environments/example/environment.pkr.hcl" | xargs) && ansible-inventory -i ../environments/example/ansible --list
+# Deploy the playbook
+export $(grep -v " " "../environments/example/environment.pkr.hcl" | xargs) && ansible-playbook -i ../environments/example/ansible playbook.yml
 ```
