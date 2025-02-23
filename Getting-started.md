@@ -35,5 +35,6 @@ Finally you can run your Ansible playbook to configure the servers.
 
 ```bash
 cd ansible/
+make activate
 ansible-playbook -i ../environments/test/ansible playbook.yml
 ```
